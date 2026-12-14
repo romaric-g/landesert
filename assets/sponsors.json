@@ -264,5 +264,29 @@
       1
     ],
     "sponsor": false
+  },
+  {
+    "name": "SOCODIF",
+    "description": "SOCODIF, sponsor de notre aventure 4L Trophy.",
+    "zone": "vitre_de_custode_gauche",
+    "zoneName": "Vitre de custode gauche",
+    "category": "300",
+    "image": "assets/images/sponsors/SOCODIF.png",
+    "params": {
+      "size": 28,
+      "rotation": 0,
+      "flip": false
+    },
+    "position": {
+      "x": 0.7643,
+      "y": 0.8183,
+      "z": 0.3544
+    },
+    "projection": [
+      0,
+      0,
+      -1
+    ],
+    "sponsor": true
   }
 ]
