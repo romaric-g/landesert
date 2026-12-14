@@ -132,14 +132,55 @@ const sponsorsReady = fetch("assets/sponsors.json")
 
       card.appendChild(logoDiv);
       card.appendChild(info);
-      sponsorsList.appendChild(card);
       sponsorCardEls.push(card);
 
       card.addEventListener("click", () => {
         focusOnSponsor(sp, index);
       });
     });
+    paginateSponsorCards();
   });
+
+// ---- Sponsor list pages: the current page dot is a bar that fills in 5 s (CSS animation,
+// paused while the list is hovered); when it ends, the next page is shown ----
+const CARDS_PER_PAGE = 6;
+
+function paginateSponsorCards() {
+  const pages = [];
+  for (let i = 0; i < sponsorCardEls.length; i += CARDS_PER_PAGE) {
+    const page = document.createElement("div");
+    page.className = "sponsors-page";
+    page.append(...sponsorCardEls.slice(i, i + CARDS_PER_PAGE));
+    pages.push(page);
+  }
+  sponsorsList.append(...pages);
+  pages[0]?.classList.add("current");
+  if (pages.length < 2) return;
+
+  const dots = pages.map((_, i) => {
+    const dot = document.createElement("button");
+    dot.type = "button";
+    dot.setAttribute("aria-label", `Page ${i + 1} des sponsors`);
+    dot.innerHTML = "<span><span></span></span>";
+    dot.addEventListener("click", () => showPage(i));
+    return dot;
+  });
+  dots[0].setAttribute("aria-current", "true");
+  const pager = document.createElement("div");
+  pager.className = "sponsors-pager";
+  pager.append(...dots);
+  sponsorsList.append(pager);
+
+  let current = 0;
+  function showPage(i) {
+    pages[current].classList.remove("current");
+    dots[current].removeAttribute("aria-current");
+    current = i;
+    pages[i].classList.add("current");
+    dots[i].setAttribute("aria-current", "true");
+  }
+  pager.addEventListener("animationend", () => showPage((current + 1) % pages.length));
+}
 
 // ---- Mobile menu toggle ----
 const menuToggle = document.querySelector(".menu-toggle");
