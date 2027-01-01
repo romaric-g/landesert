@@ -29,7 +29,7 @@ export const siteConfig = {
         role: "Pilote",
         photo: "assets/images/Photo cyprien transparent 400X400.png",
         description:
-          "Mécanicien agricole chez Agrivision à Liposthey (40).<br/><br/>" +
+          "Mécanicien agricole chez Legum’land à Liposthey (40).<br/><br/>" +
           "Cyprien, mécanicien de profession, est passionné par les vieilles mécaniques. Il est fasciné par le fait de pouvoir entretenir et restaurer des véhicules plus anciens que lui, en les ramenant à un état impeccable grâce à ses propres mains.",
       },
     ],
@@ -140,4 +140,12 @@ export const galleryImages = [
   { small: "assets/images/gallery/small/img_8277.jpg", src: "assets/images/gallery/img_8277.jpg", alt: "Photo 17" },
   { small: "assets/images/gallery/small/img_8299.jpg", src: "assets/images/gallery/img_8299.jpg", alt: "Photo 18" },
   { small: "assets/images/gallery/small/img_8286.jpg", src: "assets/images/gallery/img_8286.jpg", alt: "Photo 19" },
+  { small: "assets/images/gallery/small/img_8734.jpg", src: "assets/images/gallery/img_8734.jpg", alt: "Photo 20" },
+  { small: "assets/images/gallery/small/img_8792.jpg", src: "assets/images/gallery/img_8792.jpg", alt: "Photo 21" },
+  { small: "assets/images/gallery/small/img_8731.jpg", src: "assets/images/gallery/img_8731.jpg", alt: "Photo 22" },
+  { small: "assets/images/gallery/small/img_8735.jpg", src: "assets/images/gallery/img_8735.jpg", alt: "Photo 23" },
+  { small: "assets/images/gallery/small/img_photo1.jpg", src: "assets/images/gallery/img_photo1.jpg", alt: "Photo 24" },
+  { small: "assets/images/gallery/small/img_photo2.jpg", src: "assets/images/gallery/img_photo2.jpg", alt: "Photo 25" },
+  { small: "assets/images/gallery/small/img_8758.jpg", src: "assets/images/gallery/img_8758.jpg", alt: "Photo 26" },
+  { small: "assets/images/gallery/small/img_1250231.jpg", src: "assets/images/gallery/img_1250231.jpg", alt: "Photo 27" },
 ];
